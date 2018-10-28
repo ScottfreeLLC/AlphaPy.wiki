@@ -16,6 +16,6 @@ Some of the things we have done and plan to do over the next year or so:
 
 * Symbol Groups, e.g., Quantopian pipeline exports or stock screeners.
 
-* We are considering a Flask app with front-end but this is lower priority for now.
+* We are considering a Flask app or Plotly Dash front-end but this is lower priority for now.
 
 Please feel free to contribute other ideas for enhancements, and thanks for your support.
