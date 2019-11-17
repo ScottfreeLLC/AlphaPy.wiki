@@ -1,5 +1,3 @@
-## State of Market Data Feeds 2019-11-17
-
 In the search for free market data, we must adapt. In the past couple of years, we have seen Google and Yahoo drop free quotes, but other data providers have emerged. This Wiki page describes the alternatives for both daily and intraday data.
 
 ***
